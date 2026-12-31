@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CIN and LLPIN checker</title>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <h1>CIN and LLPIN checker</h1>
+  <p>Paste one number per line to see what each one says.</p>
+  <label for="input">CINs and LLPINs</label>
+  <textarea id="input" rows="7" spellcheck="false" autocapitalize="characters" placeholder="L17110MH1973PLC019786&#10;AAA-1234"></textarea>
+  <div class="actions">
+    <button id="check">Check numbers</button>
+    <button id="example" class="quiet">Try an example</button>
+    <button id="clear" class="quiet">Clear</button>
+  </div>
+  <p id="summary" role="status"></p>
+  <table id="table" hidden>
+    <thead><tr><th>Number</th><th>Result</th><th>Kind</th><th>Listing</th><th>State</th><th>Year</th><th>Company type</th></tr></thead>
+    <tbody id="rows"></tbody>
+  </table>
+  <button id="more" class="quiet" hidden>Show more results</button>
+  <p class="note">This checks the format only. It does not confirm that the company or LLP exists. Confirm important details on the MCA portal.</p>
+</main>
+<script src="checker.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
